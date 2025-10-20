@@ -234,18 +234,33 @@ footer:hover {
   #ConteinerCadastrados {
     margin-top: 10vh;
     padding: 20px;
+    width: 95%;
   }
 
   #titulo {
-    font-size: 22px;
+    font-size: 20px;
     text-align: center;
   }
 
   .EscolhaHeader {
-    font-size: 20px;
+    font-size: 18px;
+    margin-right: 10px;
+  }
+
+  #Nome,
+  #idade,
+  #cadastro,
+  #VerLista {
+    width: 100%;
+    max-width: 100%;
+    font-size: 18px;
+  }
+
+  #lista {
+    width: 100%;
+    max-width: 100%;
   }
 }
-
 
     
 
