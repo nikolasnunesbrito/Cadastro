@@ -1,0 +1,42 @@
+<!DOCTYPE html>
+<html lang="pt-br">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <link rel="stylesheet" href="mystyle.css">
+    <title> Cadastro</title>
+</head>
+
+ <body>
+
+  <header>
+    <a href="#ConteinerCadastro" class="EscolhaHeader"  onclick="ativarNeon()" >Cadastro</a>
+    <a href="#ConteinerCadastrados" class="EscolhaHeader"  onclick="ativarNeon2()" >Cadastros Realizados</a>
+  </header>
+     
+ 
+    <div id="ConteinerCadastro">
+       <h1 id="titulo">Cadastrar</h1>
+
+       <input id="Nome" type="text" placeholder="Digite seu nome aqui">
+       <input id="idade" type="text" placeholder="Digite sua idade">
+
+       <button id="cadastro" onclick="cadastrar()">Cadastrar</button>
+       <div id="mensagem" class="mensagem-box">Cadastro realizado com sucesso!</div>
+       
+    </div>
+
+    <div id="ConteinerCadastrados">
+      <h1 id="titulo">Cadastros Realizados</h1>
+      <div id="lista">
+        
+      </div>
+      <button id="VerLista" onclick=" ListaCadastros()">Cadastros</button>
+    </div>
+
+  <footer>
+   
+  </footer>
+   <script src="script.js"></script>
+ </body>
+</html>
