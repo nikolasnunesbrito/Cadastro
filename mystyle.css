@@ -79,11 +79,11 @@ footer:hover {
     font-family: 'Franklin Gothic Medium', 'Arial Narrow', Arial, sans-serif;
     font-size: 30px;
     margin-right: 20px;
-    color: rgb(0, 0, 0);
+    color: rgb(255, 255, 255);
     text-decoration: none;
 }
 .EscolhaHeader:hover{
-    color: darkgray;
+    color: rgb(0, 0, 0);
     
 }
 
